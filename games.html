@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Игры — Моя жизнь</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Моя жизнь</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="movies.html">Фильмы</a></li>
+          <li><a href="music.html">Музыка</a></li>
+          <li><a href="games.html" class="active">Игры</a></li>
+          <li><a href="about.html">Обо мне</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Игры</h2>
+    <p class="lead">Мне нравятся игры, где нужно включать голову, но при этом не теряешь эмоции. Головоломки, совместные приключения, атмосферные истории — вот это моё.</p>
+
+
+    <section class="memory-game card" aria-labelledby="memory-title">
+      <div class="memory-heading">
+        <div>
+          <p class="memory-kicker">НЕБОЛЬШАЯ ПАУЗА</p>
+          <h3 id="memory-title">Игра «Найди пару»</h3>
+          <p class="memory-description">Открывай карточки по две и находи одинаковые картинки. Постарайся собрать все пары за минимальное число ходов!</p>
+        </div>
+        <div class="memory-stats" aria-live="polite">
+          <div><span class="stat-label">Ходы</span><strong id="moves">0</strong></div>
+          <div><span class="stat-label">Время</span><strong id="timer">00:00</strong></div>
+          <div><span class="stat-label">Пары</span><strong id="pairs">0 / 6</strong></div>
+        </div>
+      </div>
+
+      <div class="memory-toolbar">
+        <span id="game-message" class="game-message" role="status">Нажми «Начать игру», чтобы попробовать.</span>
+        <div class="memory-actions">
+          <button type="button" id="start-game" class="memory-button primary">Начать игру</button>
+          <button type="button" id="restart-game" class="memory-button">Заново</button>
+        </div>
+      </div>
+
+      <div id="memory-board" class="memory-board" aria-label="Игровое поле: 12 карточек">
+        <button class="memory-card" type="button" disabled aria-label="Карточка 1"><span>?</span></button>
+        <button class="memory-card" type="button" disabled aria-label="Карточка 2"><span>?</span></button>
+        <button class="memory-card" type="button" disabled aria-label="Карточка 3"><span>?</span></button>
+        <button class="memory-card" type="button" disabled aria-label="Карточка 4"><span>?</span></button>
+        <button class="memory-card" type="button" disabled aria-label="Карточка 5"><span>?</span></button>
+        <button class="memory-card" type="button" disabled aria-label="Карточка 6"><span>?</span></button>
+        <button class="memory-card" type="button" disabled aria-label="Карточка 7"><span>?</span></button>
+        <button class="memory-card" type="button" disabled aria-label="Карточка 8"><span>?</span></button>
+        <button class="memory-card" type="button" disabled aria-label="Карточка 9"><span>?</span></button>
+        <button class="memory-card" type="button" disabled aria-label="Карточка 10"><span>?</span></button>
+        <button class="memory-card" type="button" disabled aria-label="Карточка 11"><span>?</span></button>
+        <button class="memory-card" type="button" disabled aria-label="Карточка 12"><span>?</span></button>
+      </div>
+      <p class="memory-note">Подсказка: запоминай расположение картинок — это поможет найти пары быстрее.</p>
+    </section>
+
+    <div class="cards">
+      <div class="card">
+        <h3>We Were Here (все части)</h3>
+        <p>Обожаю эти игры за то, что они про взаимодействие. Нужно объяснять, слушать, договариваться — это как мини-тренинг по коммуникации, только весело.</p>
+        <img src="img/wewere.jpg" alt="We Were Here">
+      </div>
+
+      <div class="card">
+        <h3>R.E.P.O</h3>
+        <p>Когда выживание — это про координацию и нервы: тащим ценности и не разносим всё вокруг.</p>
+        <img src="img/repo.jpg" alt="R.E.P.O">
+      </div>
+
+      <div class="card">
+        <h3>The FOREST</h3>
+        <p>Выживание, где страшнее не голод, а то, что прячется в темноте. Строим базу, прячемся от каннибалов и исследуем жуткие пещеры.</p>
+        <img src="img/forest.jpg" alt="The Forest">
+      </div>
+
+      <div class="card">
+        <h3>RAFT</h3>
+        <p>Строим плавучий дом, собираем ресурсы и не даём акуле всё испортить. Идеально, если хочется выживания без лишнего ужаса.</p>
+        <img src="img/raft.jpg" alt="Raft">
+      </div>
+    </div>
+  </main>
+
+  <footer class="container">
+    <p>&copy; 2026 Моя жизнь.</p>
+  </footer>
+  <script src="js/memory-game.js" defer></script>
+</body>
+</html>

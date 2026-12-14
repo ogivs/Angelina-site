@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Главная — Моя жизнь</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Моя жизнь</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Главная</a></li>
+          <li><a href="movies.html">Фильмы</a></li>
+          <li><a href="music.html">Музыка</a></li>
+          <li><a href="games.html">Игры</a></li>
+          <li><a href="about.html">Обо мне</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Привет! Я Ангелина</h2>
+    <p class="lead">Мой уголок про любимое. Только то, что по-настоящему радует.</p>
+
+    <section>
+      <h3>Прямо сейчас меня особенно цепляет:</h3>
+      <div class="cards">
+        <div class="card">
+          <h4>«Горничная»</h4>
+          <p>Люблю эту атмосферу — вроде бы простая история, но столько эмоций и деталей, что хочется пересматривать.</p>
+        </div>
+        <div class="card">
+          <h4>Гарри Поттер</h4>
+          <p>Мир, в который я возвращаюсь снова и снова. Иногда просто хочется немного магии в обычный день.</p>
+        </div>
+        <div class="card">
+          <h4>Головоломки We Were Here</h4>
+          <p>Обожаю, когда игра заставляет думать и работать в паре. Это как совместное приключение, только через экран.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h3>Немного картинок</h3>
+      <div class="carousel">
+  <div class="carousel-track" id="track">
+    <div class="carousel-slide"><img src="img/dog.jpg" alt="Собака"></div>
+    <div class="carousel-slide"><img src="img/catt (1).jpg" alt="Кошка"></div>
+    <div class="carousel-slide"><img src="img/dogg.jpg" alt="Собака"></div>
+  </div>
+  <button class="prev" onclick="move(-1)">‹</button>
+  <button class="next" onclick="move(1)">›</button>
+</div>
+
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>&copy; 2026 Моя жизнь.</p>
+  </footer>
+
+  <script>
+    const track = document.getElementById('track');
+    function move(step) {
+      const width = track.clientWidth;
+      track.scrollBy({ left: step * width, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
